@@ -1,45 +1,10 @@
 {
  "user": "ershavait",
- "updated": "2026-12-12T22:13:44.329421+00:00",
- "total": 283,
+ "updated": "2026-12-13T21:40:25.355851+00:00",
+ "total": 284,
  "longest_streak": 50,
  "current_streak": 0,
  "days": [
-  {
-   "date": "2025-12-07",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-08",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-09",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-10",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-11",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-12",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-13",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-14",
    "count": 0,
@@ -1857,6 +1822,11 @@
   },
   {
    "date": "2026-12-12",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-13",
    "count": 0,
    "level": 0
   }
